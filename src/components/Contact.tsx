@@ -5,25 +5,25 @@ const contactInfo = [
     icon: FiMapPin,
     label: 'Endereço',
     value: 'Rua dos Animais, 123 - Centro, São Paulo - SP',
-    color: 'bg-blue-50 text-blue-700',
+    color: 'bg-blue-50 text-blue-800',
   },
   {
     icon: FiPhone,
     label: 'Telefone',
     value: '(19) 99710-3303',
-    color: 'bg-accent-50 text-accent-700',
+    color: 'bg-accent-50 text-accent-800',
   },
   {
     icon: FiMail,
     label: 'E-mail',
     value: 'contato@petvida.com.br',
-    color: 'bg-primary-50 text-primary-700',
+    color: 'bg-orange-50 text-orange-800',
   },
   {
     icon: FiClock,
     label: 'Horário',
     value: 'Seg-Sáb: 8h às 19h | Dom: 9h às 14h',
-    color: 'bg-purple-50 text-purple-700',
+    color: 'bg-purple-50 text-purple-800',
   },
 ];
 
@@ -35,13 +35,13 @@ export default function Contact() {
         <div className="text-center mb-16">
           <p className="inline-flex items-center gap-2 bg-accent-50 rounded-full px-4 py-1.5 mb-6">
             <span className="w-2 h-2 rounded-full bg-accent-500" aria-hidden="true" />
-            <span className="text-accent-800 text-sm font-semibold tracking-wide uppercase">
+            <span className="text-accent-900 text-sm font-semibold tracking-wide uppercase">
               Contato
             </span>
           </p>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-gray-900 mb-4">
             Entre em{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent-500 to-accent-700">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent-600 to-accent-800">
               contato
             </span>
           </h2>

@@ -6,37 +6,37 @@ const services = [
     icon: FiDroplet,
     title: 'Banho & Hidratação',
     description: 'Banhos relaxantes com produtos premium e hidratação profunda para pelos saudáveis.',
-    color: 'bg-blue-50 text-blue-600',
+    color: 'bg-blue-50 text-blue-700',
   },
   {
     icon: FiScissors,
     title: 'Tosa Profissional',
     description: 'Tosas higiênicas e estéticas realizadas por profissionais experientes e carinhosos.',
-    color: 'bg-primary-50 text-primary-700',
+    color: 'bg-orange-50 text-orange-800',
   },
   {
     icon: GiHealthNormal,
     title: 'Veterinário',
     description: 'Atendimento veterinário completo com consultas, vacinas e exames preventivos.',
-    color: 'bg-accent-50 text-accent-700',
+    color: 'bg-accent-50 text-accent-800',
   },
   {
     icon: GiDogBowl,
     title: 'Alimentação',
     description: 'Rações premium e dietas especiais selecionadas para cada necessidade do seu pet.',
-    color: 'bg-orange-50 text-orange-700',
+    color: 'bg-amber-50 text-amber-800',
   },
   {
     icon: FiShield,
     title: 'Pet Sitter',
     description: 'Cuidamos do seu pet com todo carinho enquanto você viaja ou precisa se ausentar.',
-    color: 'bg-purple-50 text-purple-700',
+    color: 'bg-purple-50 text-purple-800',
   },
   {
     icon: FiTruck,
     title: 'Leva e Traz',
     description: 'Serviço de transporte para buscar e levar seu pet com total segurança e conforto.',
-    color: 'bg-teal-50 text-teal-700',
+    color: 'bg-teal-50 text-teal-800',
   },
 ];
 
@@ -50,14 +50,14 @@ export default function About() {
           <div>
             <p className="inline-flex items-center gap-2 bg-primary-50 rounded-full px-4 py-1.5 mb-6">
               <span className="w-2 h-2 rounded-full bg-primary-500" aria-hidden="true" />
-              <span className="text-primary-800 text-sm font-semibold tracking-wide uppercase">
+              <span className="text-amber-900 text-sm font-semibold tracking-wide uppercase">
                 Sobre Nós
               </span>
             </p>
 
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight mb-6">
               Mais de{' '}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-primary-700">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-primary-800">
                 10 anos
               </span>{' '}
               cuidando de quem você ama
@@ -75,17 +75,17 @@ export default function About() {
             </p>
 
             {/* Stats */}
-            <div className="grid grid-cols-3 gap-6" role="list" aria-label="Estatísticas">
-              <div role="listitem" className="text-center sm:text-left">
-                <p className="text-3xl md:text-4xl font-extrabold text-primary-700">5k+</p>
+            <div className="grid grid-cols-3 gap-6">
+              <div className="text-center sm:text-left">
+                <p className="text-3xl md:text-4xl font-extrabold text-amber-800">5k+</p>
                 <p className="text-gray-600 text-sm font-medium mt-1">Clientes Felizes</p>
               </div>
-              <div role="listitem" className="text-center sm:text-left">
-                <p className="text-3xl md:text-4xl font-extrabold text-primary-700">10+</p>
+              <div className="text-center sm:text-left">
+                <p className="text-3xl md:text-4xl font-extrabold text-amber-800">10+</p>
                 <p className="text-gray-600 text-sm font-medium mt-1">Anos de Experiência</p>
               </div>
-              <div role="listitem" className="text-center sm:text-left">
-                <p className="text-3xl md:text-4xl font-extrabold text-primary-700">15</p>
+              <div className="text-center sm:text-left">
+                <p className="text-3xl md:text-4xl font-extrabold text-amber-800">15</p>
                 <p className="text-gray-600 text-sm font-medium mt-1">Profissionais</p>
               </div>
             </div>
@@ -97,8 +97,8 @@ export default function About() {
               <img
                 src="/images/about-pets.jpg"
                 alt="Equipe PetVida cuidando de pets com carinho"
-                width={800}
-                height={500}
+                width={733}
+                height={400}
                 loading="lazy"
                 decoding="async"
                 className="w-full h-[400px] md:h-[500px] object-cover"
@@ -108,7 +108,7 @@ export default function About() {
             {/* Floating card */}
             <div className="absolute -bottom-6 -left-4 sm:-left-6 bg-white rounded-2xl shadow-xl p-4 sm:p-5 flex items-center gap-3">
               <div className="w-12 h-12 bg-accent-100 rounded-full flex items-center justify-center" aria-hidden="true">
-                <FiShield className="w-6 h-6 text-accent-700" />
+                <FiShield className="w-6 h-6 text-accent-800" />
               </div>
               <div>
                 <p className="font-bold text-gray-900 text-sm">100% Confiável</p>
@@ -122,7 +122,7 @@ export default function About() {
         <div className="text-center mb-14">
           <p className="inline-flex items-center gap-2 bg-accent-50 rounded-full px-4 py-1.5 mb-6">
             <span className="w-2 h-2 rounded-full bg-accent-500" aria-hidden="true" />
-            <span className="text-accent-800 text-sm font-semibold tracking-wide uppercase">
+            <span className="text-accent-900 text-sm font-semibold tracking-wide uppercase">
               Nossos Serviços
             </span>
           </p>
@@ -131,11 +131,10 @@ export default function About() {
           </h3>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8" role="list" aria-label="Lista de serviços">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
           {services.map((service) => (
             <article
               key={service.title}
-              role="listitem"
               className="group bg-white border border-gray-100 rounded-2xl p-6 md:p-8 hover:shadow-xl hover:shadow-gray-100 hover:-translate-y-1 transition-all duration-300"
             >
               <div className={`inline-flex items-center justify-center w-14 h-14 rounded-2xl ${service.color} mb-5`} aria-hidden="true">

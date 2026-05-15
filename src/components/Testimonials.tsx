@@ -57,13 +57,7 @@ const testimonials: Testimonial[] = [
 ];
 
 const QuoteIcon = ({ className }: { className: string }) => (
-  <svg
-    className={className}
-    fill="currentColor"
-    viewBox="0 0 24 24"
-    aria-hidden="true"
-    role="img"
-  >
+  <svg className={className} fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
     <path d="M4.583 17.321C3.553 16.227 3 15 3 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 01-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179zm10 0C13.553 16.227 13 15 13 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 01-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179z" />
   </svg>
 );
@@ -143,7 +137,7 @@ export default function Testimonials() {
         <div className="text-center mb-14">
           <p className="inline-flex items-center gap-2 bg-primary-50 rounded-full px-4 py-1.5 mb-6">
             <span className="w-2 h-2 rounded-full bg-primary-500" aria-hidden="true" />
-            <span className="text-primary-800 text-sm font-semibold tracking-wide uppercase">
+            <span className="text-amber-900 text-sm font-semibold tracking-wide uppercase">
               Depoimentos
             </span>
           </p>
@@ -159,12 +153,12 @@ export default function Testimonials() {
         </div>
 
         {/* Main highlighted card */}
-        <div className="relative mb-8" role="region" aria-label="Depoimento em destaque" aria-live="polite">
+        <div className="relative mb-8" aria-live="polite">
           <button
             type="button"
             onClick={goPrev}
             aria-label="Depoimento anterior"
-            className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-3 sm:-translate-x-5 z-20 w-11 h-11 rounded-full bg-white border border-gray-200 shadow-lg flex items-center justify-center text-gray-700 hover:bg-primary-500 hover:text-white hover:border-primary-500 transition-all duration-300 hover:scale-110 cursor-pointer"
+            className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-3 sm:-translate-x-5 z-20 w-12 h-12 rounded-full bg-white border border-gray-200 shadow-lg flex items-center justify-center text-gray-700 hover:bg-primary-500 hover:text-white hover:border-primary-500 transition-all duration-300 hover:scale-110 cursor-pointer"
           >
             <FiChevronLeft className="w-5 h-5" aria-hidden="true" />
           </button>
@@ -172,7 +166,7 @@ export default function Testimonials() {
             type="button"
             onClick={goNext}
             aria-label="Próximo depoimento"
-            className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-3 sm:translate-x-5 z-20 w-11 h-11 rounded-full bg-white border border-gray-200 shadow-lg flex items-center justify-center text-gray-700 hover:bg-primary-500 hover:text-white hover:border-primary-500 transition-all duration-300 hover:scale-110 cursor-pointer"
+            className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-3 sm:translate-x-5 z-20 w-12 h-12 rounded-full bg-white border border-gray-200 shadow-lg flex items-center justify-center text-gray-700 hover:bg-primary-500 hover:text-white hover:border-primary-500 transition-all duration-300 hover:scale-110 cursor-pointer"
           >
             <FiChevronRight className="w-5 h-5" aria-hidden="true" />
           </button>
@@ -202,29 +196,31 @@ export default function Testimonials() {
               <Stars count={active.rating} className="w-5 h-5 text-yellow-300" />
             </div>
 
-            {/* Dots */}
-            <div className="flex items-center justify-center gap-2 mt-8" role="tablist" aria-label="Navegar depoimentos">
+            {/* Dots — min 48px touch target via padding */}
+            <div className="flex items-center justify-center gap-0 mt-6">
               {testimonials.map((_, i) => (
                 <button
                   key={i}
                   type="button"
-                  role="tab"
                   onClick={() => goTo(i)}
-                  aria-selected={i === activeIndex}
                   aria-label={`Depoimento ${i + 1} de ${testimonials.length}`}
-                  className={`rounded-full transition-all duration-300 cursor-pointer ${
-                    i === activeIndex
-                      ? 'w-8 h-2.5 bg-white'
-                      : 'w-2.5 h-2.5 bg-white/30 hover:bg-white/60'
-                  }`}
-                />
+                  className="p-3 cursor-pointer group"
+                >
+                  <span
+                    className={`block rounded-full transition-all duration-300 ${
+                      i === activeIndex
+                        ? 'w-8 h-2.5 bg-white'
+                        : 'w-2.5 h-2.5 bg-white/30 group-hover:bg-white/60'
+                    }`}
+                  />
+                </button>
               ))}
             </div>
           </blockquote>
         </div>
 
-        {/* Bottom cycling cards */}
-        <div className="grid sm:grid-cols-3 gap-4 md:gap-6" role="list" aria-label="Outros depoimentos">
+        {/* Bottom cycling cards — NO role="list", just a group */}
+        <div className="grid sm:grid-cols-3 gap-4 md:gap-6">
           {bottomCards.map((testimonial) => (
             <button
               key={testimonial.originalIndex}

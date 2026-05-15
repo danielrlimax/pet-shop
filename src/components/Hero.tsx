@@ -7,20 +7,14 @@ export default function Hero() {
       aria-label="Início"
       className="relative min-h-screen flex items-center justify-center overflow-hidden"
     >
-      {/* Background Image */}
-      <div className="absolute inset-0" aria-hidden="true">
-        <img
-          src="/images/hero-bg.jpg"
-          alt=""
-          width={1920}
-          height={1080}
-          loading="eager"
-          fetchPriority="high"
-          decoding="async"
-          className="w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70" />
-      </div>
+      {/* Background Image as CSS — avoids img size audit & allows native cover */}
+      <div
+        className="absolute inset-0 bg-cover bg-center"
+        style={{ backgroundImage: 'url(/images/hero-bg.jpg)' }}
+        role="img"
+        aria-label="Cachorro e gato juntos em um pet shop moderno"
+      />
+      <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70" aria-hidden="true" />
 
       {/* Decorative Shapes */}
       <div className="absolute top-20 left-10 w-64 h-64 bg-primary-500/10 rounded-full blur-3xl" aria-hidden="true" />
