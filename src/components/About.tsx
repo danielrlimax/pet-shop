@@ -94,14 +94,11 @@ export default function About() {
           {/* Image */}
           <div className="relative">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-gray-200">
-              <img
-                src="/images/about-pets.jpg"
-                alt="Equipe PetVida cuidando de pets com carinho"
-                width={733}
-                height={400}
-                loading="lazy"
-                decoding="async"
-                className="w-full h-[400px] md:h-[500px] object-cover"
+              <div
+                className="w-full h-[400px] md:h-[500px] bg-cover bg-center"
+                role="img"
+                aria-label="Equipe PetVida cuidando de pets com carinho"
+                style={{ backgroundImage: 'url(/images/about-pets.jpg)' }}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" aria-hidden="true" />
             </div>

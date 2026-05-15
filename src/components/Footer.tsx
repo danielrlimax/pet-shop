@@ -53,7 +53,7 @@ export default function Footer() {
             <h3 className="text-2xl sm:text-3xl font-extrabold text-white mb-2">
               Agende uma visita hoje!
             </h3>
-            <p className="text-white/90 text-base max-w-md">
+            <p className="text-white text-base max-w-md">
               Seu pet merece o melhor. Fale conosco e agende um horário especial.
             </p>
           </div>
@@ -61,7 +61,7 @@ export default function Footer() {
             href="https://wa.me/5519997103303?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20para%20meu%20pet."
             target="_blank"
             rel="noopener noreferrer"
-            className="relative flex-shrink-0 bg-white text-primary-700 font-bold px-8 py-4 rounded-2xl hover:bg-gray-50 hover:scale-105 transition-all duration-300 shadow-lg"
+            className="relative flex-shrink-0 bg-white text-gray-900 font-bold px-8 py-4 rounded-2xl hover:bg-gray-50 hover:scale-105 transition-all duration-300 shadow-lg"
           >
             Falar no WhatsApp
           </a>
@@ -82,12 +82,12 @@ export default function Footer() {
               </span>
             </div>
 
-            <p className="text-gray-400 leading-relaxed mb-8 max-w-sm">
+            <p className="text-gray-300 leading-relaxed mb-8 max-w-sm">
               Há mais de 10 anos cuidando de quem você ama. Nosso compromisso é com a saúde,
               o bem-estar e a felicidade do seu pet, sempre com carinho e profissionalismo.
             </p>
 
-            <p className="text-xs text-gray-500 uppercase tracking-widest font-semibold mb-4">
+            <p className="text-xs text-gray-300 uppercase tracking-widest font-semibold mb-4">
               Siga-nos nas redes
             </p>
             <nav aria-label="Redes sociais" className="flex items-center gap-3">
@@ -98,7 +98,7 @@ export default function Footer() {
                   aria-label={social.label}
                   className="group w-11 h-11 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center hover:bg-gradient-to-br hover:from-primary-500 hover:to-primary-600 hover:border-primary-500 hover:scale-110 hover:shadow-lg hover:shadow-primary-500/20 transition-all duration-300"
                 >
-                  <social.icon className="w-[18px] h-[18px] text-gray-400 group-hover:text-white transition-colors" aria-hidden="true" />
+                  <social.icon className="w-[18px] h-[18px] text-gray-300 group-hover:text-white transition-colors" aria-hidden="true" />
                 </a>
               ))}
             </nav>
@@ -116,7 +116,7 @@ export default function Footer() {
                 </div>
                 <p className="text-white font-semibold text-sm mb-2">{card.title}</p>
                 {card.lines.map((line) => (
-                  <p key={line} className="text-gray-400 text-sm leading-relaxed">{line}</p>
+                  <p key={line} className="text-gray-300 text-sm leading-relaxed">{line}</p>
                 ))}
               </div>
             ))}
@@ -127,7 +127,7 @@ export default function Footer() {
         <div className="h-px bg-gradient-to-r from-transparent via-white/10 to-transparent mb-6" aria-hidden="true" />
 
         {/* Bottom Bar */}
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 py-4 text-sm text-gray-500">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 py-4 text-sm text-gray-300">
           <span>
             PetVida {new Date().getFullYear()}. Todos os direitos reservados.
           </span>
